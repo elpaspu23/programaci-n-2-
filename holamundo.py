@@ -2,7 +2,7 @@ from flask import Flask, render_template_string
 
 app = Flask(__name__)
 
-@app.route('/clase_1')
+@app.route('/')
 def hola_mundo():
     contenido_html="<h1>Hola mundo</h1>"
 
